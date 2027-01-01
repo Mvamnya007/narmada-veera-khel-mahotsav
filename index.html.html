@@ -1,0 +1,1914 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>नर्मदा वीरा खेल महोत्सव - नगर पालिका परिषद सिवनी मालवा</title>
+  <style>
+    :root {
+      --navy-950: #0a192f;
+      --navy-900: #0f172a;
+      --navy-800: #1e3a8a;
+      --navy-700: #1d4ed8;
+      --navy-100: #dbeafe;
+      --navy-50: #eff6ff;
+      --saffron-700: #c2410c;
+      --saffron-600: #ea580c;
+      --saffron-500: #f97316;
+      --saffron-400: #fb923c;
+      --saffron-100: #ffedd5;
+      --saffron-50: #fff7ed;
+      --emerald-700: #047857;
+      --emerald-600: #059669;
+      --emerald-100: #d1fae5;
+      --emerald-50: #ecfdf5;
+      --amber-800: #92400e;
+      --amber-200: #fde68a;
+      --amber-50: #fffbeb;
+      --red-600: #dc2626;
+      --red-100: #fee2e2;
+      --red-50: #fef2f2;
+      --slate-900: #0f172a;
+      --slate-700: #334155;
+      --slate-600: #475569;
+      --slate-500: #64748b;
+      --slate-300: #cbd5e1;
+      --slate-200: #e2e8f0;
+      --slate-100: #f1f5f9;
+      --slate-50: #f8fafc;
+      --white: #ffffff;
+      --radius: 14px;
+      --shadow-sm: 0 2px 6px rgba(15, 23, 42, 0.06);
+      --shadow-md: 0 8px 22px rgba(15, 23, 42, 0.14);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: "Noto Sans Devanagari", "Kohinoor Devanagari", "Mangal", "Segoe UI", system-ui, -apple-system, sans-serif;
+      background-color: var(--slate-50);
+      color: var(--slate-900);
+      line-height: 1.5;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Notice Bar */
+    .notice-bar {
+      background: linear-gradient(90deg, var(--saffron-600), var(--saffron-500), #f59e0b);
+      color: var(--white);
+      padding: 8px 14px;
+      font-size: 13px;
+      font-weight: 700;
+      text-align: center;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+    }
+
+    /* Header & Poster */
+    .app-header {
+      background: linear-gradient(135deg, var(--navy-950), var(--navy-900) 55%, var(--navy-800));
+      color: var(--white);
+      border-bottom: 4px solid var(--saffron-500);
+      box-shadow: var(--shadow-md);
+      padding: 14px 16px 10px;
+    }
+
+    .header-inner { max-width: 1240px; margin: 0 auto; }
+
+    .hero-poster {
+      position: relative;
+      margin-bottom: 12px;
+      border-radius: 18px;
+      overflow: hidden;
+      background: radial-gradient(circle at 82% 30%, rgba(251, 191, 36, 0.35), transparent 42%),
+                  linear-gradient(125deg, #07162c 0%, #173578 52%, #c2410c 100%);
+      background-size: cover;
+      background-position: center;
+      border: 1.5px solid rgba(253, 224, 71, 0.5);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.32);
+      padding: 20px 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .hero-poster.has-bg::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(120deg, rgba(7, 22, 44, 0.82), rgba(194, 65, 12, 0.64));
+      z-index: 1;
+    }
+    .hero-poster-content { position: relative; z-index: 2; max-width: 660px; }
+    .hero-poster-tag {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 237, 213, 0.55);
+      color: #ffedd5;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 13px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+      letter-spacing: 0.2px;
+    }
+    .hero-poster-title {
+      font-size: clamp(26px, 4.4vw, 38px);
+      font-weight: 900;
+      color: #fde68a;
+      text-shadow: 0 3px 12px rgba(0, 0, 0, 0.45);
+      line-height: 1.15;
+    }
+    .hero-poster-sub { font-size: 14.5px; color: #f8fafc; font-weight: 700; margin-top: 5px; }
+    .hero-poster-meta { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+    .hero-pill {
+      background: rgba(10, 25, 47, 0.65);
+      border: 1px solid rgba(255, 255, 255, 0.26);
+      color: #ffffff;
+      font-size: 12.5px;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 10px;
+    }
+    .hero-visual {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+    .hero-poster-svg {
+      width: 225px;
+      max-width: 100%;
+      height: auto;
+      filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.38));
+    }
+
+    .header-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; justify-content: flex-end; }
+    .role-badge {
+      padding: 6px 12px; border-radius: 999px; font-size: 12.5px; font-weight: 800;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      background: rgba(255, 255, 255, 0.14); color: var(--white);
+    }
+    .role-badge.admin { background: var(--emerald-600); border-color: #34d399; }
+    .role-badge.referee { background: var(--saffron-600); border-color: var(--saffron-400); }
+
+    .btn-header {
+      border: 1.5px solid rgba(255, 255, 255, 0.35);
+      background: rgba(255, 255, 255, 0.12);
+      color: var(--white);
+      padding: 7px 14px; border-radius: 10px;
+      font-size: 13px; font-weight: 700; font-family: inherit;
+      cursor: pointer; transition: all 0.2s ease;
+    }
+    .btn-header:hover { background: rgba(255, 255, 255, 0.24); }
+    .btn-header.logout { background: rgba(220, 38, 38, 0.88); border-color: #fca5a5; }
+
+    /* Tabs */
+    .tabs {
+      display: flex; gap: 8px; margin-top: 14px;
+      overflow-x: auto; padding-bottom: 4px; scrollbar-width: none;
+    }
+    .tabs::-webkit-scrollbar { display: none; }
+    .tab-btn {
+      border: none; background: rgba(255, 255, 255, 0.12); color: #dbeafe;
+      padding: 10px 15px; border-radius: 12px;
+      font-size: 13.5px; font-weight: 700; font-family: inherit;
+      cursor: pointer; white-space: nowrap; transition: all 0.2s ease;
+    }
+    .tab-btn:hover { background: rgba(255, 255, 255, 0.22); }
+    .tab-btn.active { background: var(--saffron-500); color: var(--white); box-shadow: 0 3px 10px rgba(0, 0, 0, 0.25); }
+
+    /* Container & Panels */
+    .container { max-width: 1240px; width: 100%; margin: 0 auto; padding: 20px 16px 40px; flex: 1; }
+    .tab-panel { display: none; animation: fadeIn 0.2s ease-out; }
+    .tab-panel.active { display: block; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
+
+    /* Cards & Grids */
+    .card {
+      background: var(--white);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 18px;
+    }
+    .card-header {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 10px; margin-bottom: 14px;
+    }
+    .card-title { font-size: 18px; font-weight: 800; color: var(--navy-900); }
+    .card-subtitle { font-size: 13px; color: var(--slate-500); }
+
+    .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; margin-bottom: 18px; }
+    .kpi-card {
+      background: var(--white); border: 1px solid var(--slate-200); border-radius: var(--radius);
+      padding: 16px 18px; box-shadow: var(--shadow-sm); border-left: 5px solid var(--navy-800);
+    }
+    .kpi-card.orange { border-left-color: var(--saffron-500); }
+    .kpi-card.green { border-left-color: var(--emerald-600); }
+    .kpi-card.blue { border-left-color: var(--navy-700); }
+    .kpi-label { font-size: 13px; color: var(--slate-600); font-weight: 700; }
+    .kpi-value { font-size: 32px; font-weight: 800; color: var(--navy-900); margin-top: 4px; line-height: 1.1; }
+    .kpi-foot { font-size: 12px; color: var(--slate-500); margin-top: 4px; }
+
+    .sport-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 10px; }
+    .sport-item {
+      background: var(--slate-50); border: 1px solid var(--slate-200); border-radius: 12px;
+      padding: 11px 14px; display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    }
+    .sport-name { font-size: 14px; font-weight: 700; color: var(--navy-900); }
+    .sport-cat { font-size: 11px; color: var(--slate-500); display: block; }
+    .sport-count {
+      font-size: 14px; font-weight: 800; color: var(--navy-900);
+      background: var(--navy-100); padding: 3px 10px; border-radius: 999px; min-width: 34px; text-align: center;
+    }
+
+    /* Forms */
+    .form-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(215px, 1fr)); gap: 14px; }
+    .form-group { display: flex; flex-direction: column; gap: 5px; }
+    .form-group.full { grid-column: 1 / -1; }
+    label { font-size: 13px; font-weight: 700; color: var(--slate-700); }
+
+    input[type="text"], input[type="tel"], input[type="date"], input[type="time"],
+    input[type="password"], input[type="email"], select, textarea {
+      width: 100%; padding: 10px 12px; border: 1.5px solid var(--slate-300);
+      border-radius: 10px; font-size: 14px; font-family: inherit;
+      background: var(--white); color: var(--slate-900);
+    }
+    input:focus, select:focus, textarea:focus {
+      outline: none; border-color: var(--saffron-500);
+      box-shadow: 0 0 0 3px rgba(249, 115, 22, 0.18);
+    }
+
+    .radio-row { display: flex; flex-wrap: wrap; gap: 10px; }
+    .radio-pill {
+      display: inline-flex; align-items: center; gap: 8px; padding: 9px 14px;
+      border: 1.5px solid var(--slate-300); border-radius: 12px;
+      background: var(--slate-50); cursor: pointer; font-size: 14px; font-weight: 700; color: var(--navy-900);
+    }
+    .radio-pill input { accent-color: var(--saffron-600); width: 16px; height: 16px; }
+
+    .checkbox-pill {
+      display: inline-flex; align-items: center; gap: 8px; padding: 7px 12px;
+      background: var(--slate-100); border: 1px solid var(--slate-300);
+      border-radius: 10px; font-size: 13px; font-weight: 700; color: var(--slate-700); cursor: pointer;
+    }
+    .checkbox-pill input { accent-color: var(--saffron-600); width: 16px; height: 16px; }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      border: none; border-radius: 10px; padding: 10px 16px;
+      font-size: 13.5px; font-weight: 700; font-family: inherit; cursor: pointer;
+      transition: background 0.15s ease, transform 0.1s ease;
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn-primary { background: var(--saffron-600); color: var(--white); }
+    .btn-primary:hover { background: var(--saffron-700); }
+    .btn-primary:disabled { background: var(--slate-300); color: var(--slate-500); cursor: not-allowed; }
+    .btn-navy { background: var(--navy-800); color: var(--white); }
+    .btn-navy:hover { background: var(--navy-900); }
+    .btn-emerald { background: var(--emerald-600); color: var(--white); }
+    .btn-emerald:hover { background: var(--emerald-700); }
+    .btn-outline { background: var(--white); color: var(--slate-700); border: 1.5px solid var(--slate-300); }
+    .btn-outline:hover { background: var(--slate-100); }
+    .btn-sm { padding: 5px 10px; font-size: 12px; border-radius: 8px; }
+    .btn-danger-sm {
+      background: var(--red-50); color: var(--red-600); border: 1px solid #fecaca;
+      padding: 5px 10px; font-size: 12px; font-weight: 700; border-radius: 8px; cursor: pointer; font-family: inherit;
+    }
+    .btn-danger-sm:hover { background: var(--red-100); }
+    .btn-edit-sm {
+      background: var(--navy-50); color: var(--navy-800); border: 1px solid #bfdbfe;
+      padding: 5px 10px; font-size: 12px; font-weight: 700; border-radius: 8px; cursor: pointer; font-family: inherit;
+    }
+    .btn-att {
+      padding: 5px 10px; font-size: 12px; font-weight: 700; border-radius: 999px;
+      border: 1px solid var(--slate-300); background: var(--slate-100); color: var(--slate-600); cursor: pointer; font-family: inherit;
+    }
+    .btn-att.present { background: var(--emerald-100); color: var(--emerald-700); border-color: #6ee7b7; }
+
+    /* Alerts */
+    .alert { padding: 12px 14px; border-radius: 10px; font-size: 13.5px; font-weight: 700; margin-bottom: 14px; }
+    .alert-warning { background: var(--amber-50); border: 1px solid var(--amber-200); color: var(--amber-800); }
+    .alert-error { background: var(--red-50); border: 1px solid #fecaca; color: var(--red-600); }
+
+    /* Table */
+    .table-wrap { overflow-x: auto; border: 1px solid var(--slate-200); border-radius: 12px; }
+    table { width: 100%; border-collapse: collapse; min-width: 720px; font-size: 13.5px; }
+    thead { background: var(--navy-50); color: var(--navy-900); }
+    th, td { text-align: left; padding: 11px 12px; border-bottom: 1px solid var(--slate-200); vertical-align: middle; }
+    th { font-weight: 800; font-size: 12.5px; }
+    tbody tr:hover { background: var(--slate-50); }
+
+    .badge { display: inline-block; padding: 2px 9px; border-radius: 999px; font-size: 11.5px; font-weight: 700; }
+    .badge-school { background: var(--saffron-100); color: var(--saffron-700); }
+    .badge-open { background: var(--navy-100); color: var(--navy-800); }
+    .badge-navy { background: var(--navy-100); color: var(--navy-900); }
+    .badge-round { background: var(--saffron-100); color: var(--saffron-600); }
+    .badge-done { background: var(--emerald-100); color: var(--emerald-700); }
+    .badge-live { background: var(--amber-50); color: var(--amber-800); border: 1px solid var(--amber-200); }
+    .badge-walkover { background: #fae8ff; color: #86198f; }
+    .badge-draw { background: var(--slate-200); color: var(--slate-700); }
+
+    /* Matches */
+    .matches-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 16px; }
+    .match-card {
+      background: var(--white); border: 1.5px solid var(--slate-200); border-radius: var(--radius);
+      padding: 16px; box-shadow: var(--shadow-sm); display: flex; flex-direction: column; gap: 10px;
+    }
+    .match-card.completed { border-color: #34d399; background: linear-gradient(to bottom, #ffffff, #f0fdf4); }
+    .match-meta {
+      font-size: 12px; color: var(--slate-600); background: var(--slate-50);
+      border: 1px solid var(--slate-200); padding: 6px 10px; border-radius: 8px;
+      display: flex; flex-wrap: wrap; gap: 10px; font-weight: 600;
+    }
+    .team-row {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      background: var(--slate-50); border: 1px solid var(--slate-200); padding: 10px 12px; border-radius: 10px;
+    }
+    .team-row.winner-row { background: var(--emerald-50); border-color: #34d399; }
+    .team-name { font-size: 14px; font-weight: 700; color: var(--navy-900); }
+    .score-sub { font-size: 12px; color: var(--slate-600); font-weight: 600; }
+    .score-controls { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
+    .score-btn {
+      width: 30px; height: 30px; border-radius: 8px; border: 1px solid var(--slate-300);
+      background: var(--white); font-size: 16px; font-weight: 800; cursor: pointer;
+    }
+    .score-btn.plus { background: var(--navy-800); color: var(--white); border-color: var(--navy-800); }
+    .score-val { min-width: 28px; text-align: center; font-size: 18px; font-weight: 800; color: var(--navy-900); }
+    .result-note-box {
+      background: var(--saffron-50); border-left: 4px solid var(--saffron-500);
+      padding: 8px 12px; border-radius: 8px; font-size: 13px; font-weight: 700; color: var(--navy-900);
+    }
+
+    /* Podium & Winners */
+    .podium-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; }
+    .podium-card {
+      background: linear-gradient(180deg, #ffffff, #fff7ed);
+      border: 1.5px solid #fed7aa; border-radius: var(--radius); padding: 16px; box-shadow: var(--shadow-sm);
+    }
+    .medal-row {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      padding: 8px 10px; border-radius: 8px; margin-top: 8px;
+      font-size: 13.5px; font-weight: 700; background: var(--white); border: 1px solid var(--slate-200);
+    }
+    .medal-row.gold { border-left: 4px solid #eab308; background: #fefce8; }
+    .medal-row.silver { border-left: 4px solid #94a3b8; background: #f8fafc; }
+    .medal-row.bronze { border-left: 4px solid #c2410c; background: #fff7ed; }
+
+    /* Contacts */
+    .contacts-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; }
+    .contact-card {
+      background: var(--white); border: 1.5px solid var(--slate-200); border-radius: var(--radius);
+      padding: 16px; box-shadow: var(--shadow-sm); display: flex; flex-direction: column; gap: 6px;
+      border-top: 4px solid var(--navy-800);
+    }
+    .contact-name { font-size: 16px; font-weight: 800; color: var(--navy-900); }
+    .contact-role { font-size: 12.5px; color: var(--slate-600); font-weight: 600; }
+    .btn-call {
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      background: var(--emerald-600); color: var(--white); text-decoration: none;
+      padding: 9px 12px; border-radius: 10px; font-size: 13.5px; font-weight: 700; margin-top: 6px;
+    }
+    .btn-call:hover { background: var(--emerald-700); }
+
+    /* Modal */
+    .modal-backdrop {
+      display: none; position: fixed; inset: 0; background: rgba(15, 23, 42, 0.65);
+      z-index: 1000; align-items: center; justify-content: center; padding: 16px;
+    }
+    .modal-backdrop.show { display: flex; }
+    .modal {
+      background: var(--white); border-radius: 16px; max-width: 420px; width: 100%;
+      padding: 22px; box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+    }
+    .modal-title { font-size: 18px; font-weight: 800; color: var(--navy-900); margin-bottom: 6px; }
+    .modal-hint { font-size: 12.5px; color: var(--slate-600); margin-bottom: 14px; }
+
+    /* Toast */
+    #toast-box {
+      position: fixed; bottom: 18px; right: 18px; z-index: 1100;
+      display: flex; flex-direction: column; gap: 8px; max-width: 340px;
+    }
+    .toast {
+      background: var(--emerald-700); color: var(--white); padding: 11px 16px;
+      border-radius: 12px; font-size: 13.5px; font-weight: 700;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.22); animation: fadeIn 0.2s ease-out;
+    }
+    .toast.info { background: var(--navy-800); }
+    .toast.error { background: var(--red-600); }
+
+    .empty-state { text-align: center; padding: 26px 16px; color: var(--slate-500); font-weight: 600; }
+    .hidden { display: none !important; }
+
+    /* Footer */
+    .app-footer {
+      background: var(--navy-950); color: #dbeafe; text-align: center;
+      padding: 16px; font-size: 12.5px; margin-top: auto; border-top: 3px solid var(--saffron-500);
+    }
+    .footer-contacts {
+      margin-top: 6px; font-size: 12.5px; color: #fde68a;
+      display: flex; flex-wrap: wrap; justify-content: center; gap: 14px;
+    }
+
+    @media (max-width: 640px) {
+      .hero-poster { padding: 14px; justify-content: center; text-align: center; }
+      .hero-poster-meta { justify-content: center; }
+      .hero-poster-svg { width: 155px; }
+    }
+
+    @media print {
+      .notice-bar, .app-header, .no-print, #toast-box, .app-footer { display: none !important; }
+      body { background: #fff; }
+      .container { padding: 0; max-width: 100%; }
+      .card { box-shadow: none; border: 1px solid #000; }
+    }
+  </style>
+</head>
+<body>
+
+  <div id="toast-box"></div>
+
+  <!-- Top Notice Board -->
+  <div class="notice-bar" id="notice-banner">
+    स्वामी विवेकानंद जयंती पर आयोजित खेल महोत्सव | पंजीयन अंतिम तिथि: 8 जनवरी | आयोजन: 12 जनवरी से, खेल मैदान
+  </div>
+
+  <!-- Header & Poster -->
+  <header class="app-header">
+    <div class="header-inner">
+      <div class="hero-poster" id="hero-poster">
+        <div class="hero-poster-content">
+          <span class="hero-poster-tag">॥ स्वामी विवेकानंद जयंती के पावन अवसर पर ॥</span>
+          <div class="hero-poster-title">नर्मदा वीरा खेल महोत्सव</div>
+          <div class="hero-poster-sub">नगर पालिका परिषद सिवनी मालवा (म.प्र.) • 14 खेल • स्कूली एवं ओपन वर्ग</div>
+          <div class="hero-poster-meta">
+            <span class="hero-pill">📅 12 जनवरी से</span>
+            <span class="hero-pill">📝 अंतिम तिथि: 8 जनवरी</span>
+            <span class="hero-pill">📍 खेल मैदान, सिवनी मालवा</span>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="header-actions">
+            <span class="role-badge" id="role-badge">पब्लिक व्यू</span>
+            <button type="button" class="btn-header" id="btn-open-login" onclick="window.appOpenLogin()">लॉगिन (एडमिन / रेफरी)</button>
+            <button type="button" class="btn-header logout hidden" id="btn-logout" onclick="window.appLogout()">लॉगआउट</button>
+          </div>
+          <svg class="hero-poster-svg" viewBox="0 0 260 132" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="खेल महोत्सव ग्राफिक">
+            <circle cx="206" cy="34" r="30" fill="#fbbf24" fill-opacity="0.22"/>
+            <circle cx="130" cy="68" r="56" fill="#f97316" fill-opacity="0.20"/>
+            <!-- Trophy -->
+            <path d="M106 26H154V52C154 65.25 143.25 76 130 76C116.75 76 106 65.25 106 52V26Z" fill="#fbbf24" stroke="#fef3c7" stroke-width="2.5"/>
+            <path d="M106 34H92C92 48 98 56 106 58" stroke="#fde68a" stroke-width="4" stroke-linecap="round"/>
+            <path d="M154 34H168C168 48 162 56 154 58" stroke="#fde68a" stroke-width="4" stroke-linecap="round"/>
+            <rect x="125" y="76" width="10" height="18" fill="#f59e0b"/>
+            <rect x="106" y="94" width="48" height="11" rx="4" fill="#ea580c" stroke="#ffedd5" stroke-width="2"/>
+            <path d="M130 39L133.5 46.2L141.5 47.3L135.7 52.9L137.1 60.8L130 57L122.9 60.8L124.3 52.9L118.5 47.3L126.5 46.2L130 39Z" fill="#ffffff"/>
+            <!-- Cricket Bat & Ball -->
+            <g transform="rotate(-24 50 74)">
+              <rect x="46" y="34" width="8" height="25" rx="2" fill="#fed7aa"/>
+              <rect x="42" y="59" width="16" height="44" rx="4" fill="#fde68a" stroke="#9a3412" stroke-width="2"/>
+            </g>
+            <circle cx="72" cy="96" r="9" fill="#ef4444" stroke="#fee2e2" stroke-width="2"/>
+            <!-- Volleyball -->
+            <circle cx="200" cy="84" r="18" fill="#38bdf8" fill-opacity="0.95" stroke="#e0f2fe" stroke-width="2.5"/>
+            <path d="M185 79C194 86 206 86 215 79" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+            <path d="M188 95C195 84 205 84 212 95" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+            <!-- Flame / Ribbon -->
+            <path d="M22 118C80 104 180 104 238 118" stroke="#fde68a" stroke-width="2.8" stroke-linecap="round" stroke-opacity="0.72"/>
+          </svg>
+        </div>
+      </div>
+
+      <nav class="tabs" aria-label="मुख्य टैब">
+        <button type="button" class="tab-btn active" data-tab="dashboard" onclick="window.appSwitchTab('dashboard')">📊 डैशबोर्ड</button>
+        <button type="button" class="tab-btn" data-tab="register" onclick="window.appSwitchTab('register')">📝 नया पंजीयन</button>
+        <button type="button" class="tab-btn" data-tab="list" onclick="window.appSwitchTab('list')">👥 खिलाड़ी एवं टीम सूची</button>
+        <button type="button" class="tab-btn" data-tab="matches" onclick="window.appSwitchTab('matches')">⚔️ मैच एवं परिणाम</button>
+        <button type="button" class="tab-btn" data-tab="winners" onclick="window.appSwitchTab('winners')">🥇 विजेता तालिका</button>
+        <button type="button" class="tab-btn" data-tab="contacts" onclick="window.appSwitchTab('contacts')">📞 संपर्क सूत्र</button>
+        <button type="button" class="tab-btn admin-only hidden" data-tab="settings" onclick="window.appSwitchTab('settings')">⚙️ सेटिंग्स</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- 1. DASHBOARD -->
+    <section id="tab-dashboard" class="tab-panel active">
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <div class="kpi-label">कुल पंजीयन</div>
+          <div class="kpi-value" id="kpi-total">0</div>
+          <div class="kpi-foot" id="kpi-school-open">स्कूली: 0 | ओपन: 0</div>
+        </div>
+        <div class="kpi-card orange">
+          <div class="kpi-label">उपस्थित (Check-in)</div>
+          <div class="kpi-value" id="kpi-present">0</div>
+          <div class="kpi-foot">मैदान पर दर्ज उपस्थिति</div>
+        </div>
+        <div class="kpi-card blue">
+          <div class="kpi-label">स्कूली वर्ग</div>
+          <div class="kpi-value" id="kpi-school">0</div>
+          <div class="kpi-foot">सिवनी मालवा के विद्यालय</div>
+        </div>
+        <div class="kpi-card green">
+          <div class="kpi-label">पूर्ण मैच / परिणाम</div>
+          <div class="kpi-value" id="kpi-completed">0</div>
+          <div class="kpi-foot" id="kpi-total-matches">कुल मैच: 0</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h2 class="card-title">खेल-अनुसार पंजीयन सारांश</h2>
+            <p class="card-subtitle">सभी 14 खेलों में पंजीकृत टीमों व खिलाड़ियों की संख्या</p>
+          </div>
+          <div class="no-print" style="display:flex; gap:8px; flex-wrap:wrap;">
+            <button type="button" class="btn btn-primary" onclick="window.appSwitchTab('register')">+ नया पंजीयन</button>
+            <button type="button" class="btn btn-navy" onclick="window.appSwitchTab('winners')">🥇 विजेता तालिका</button>
+          </div>
+        </div>
+        <div id="sport-summary-grid" class="sport-grid"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h2 class="card-title">स्कूल-वार एवं वार्ड-वार समरी</h2>
+            <p class="card-subtitle">सर्वश्रेष्ठ विद्यालय ट्रॉफी के आकलन हेतु प्रतिभागियों की संख्या</p>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>क्र.</th>
+                <th>विद्यालय / वार्ड का नाम</th>
+                <th>श्रेणी</th>
+                <th>कुल पंजीयन</th>
+                <th>उपस्थित</th>
+              </tr>
+            </thead>
+            <tbody id="school-summary-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. NEW REGISTRATION -->
+    <section id="tab-register" class="tab-panel">
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h2 class="card-title" id="reg-form-heading">नया पंजीयन फॉर्म</h2>
+            <p class="card-subtitle">पंजीयन अंतिम तिथि: <strong id="reg-deadline-label">8 जनवरी</strong></p>
+          </div>
+        </div>
+
+        <div id="reg-closed-alert" class="alert alert-error hidden">
+          ⛔ पंजीयन वर्तमान में बंद है। अधिक जानकारी के लिए नगर पालिका परिषद सिवनी मालवा से संपर्क करें।
+        </div>
+
+        <form id="reg-form" onsubmit="window.appSubmitReg(event)">
+          <input type="hidden" id="reg-edit-id" value="" />
+          <div class="form-group" style="margin-bottom: 14px;">
+            <label>प्रतिभागी श्रेणी चुनें *</label>
+            <div class="radio-row">
+              <label class="radio-pill">
+                <input type="radio" name="regCategory" value="स्कूली छात्र-छात्रा" checked onchange="window.appPopulateRegSports()" />
+                स्कूली छात्र-छात्रा
+              </label>
+              <label class="radio-pill">
+                <input type="radio" name="regCategory" value="ओपन वर्ग" onchange="window.appPopulateRegSports()" />
+                ओपन वर्ग (नागरिक)
+              </label>
+            </div>
+          </div>
+
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="reg-sport">खेल / प्रतियोगिता चुनें *</label>
+              <select id="reg-sport" required></select>
+            </div>
+            <div class="form-group">
+              <label for="reg-name">खिलाड़ी / टीम का नाम *</label>
+              <input type="text" id="reg-name" placeholder="जैसे: शासकीय उ.मा.वि. टीम-A या आरव दुबे" required />
+            </div>
+            <div class="form-group">
+              <label for="reg-school">विद्यालय / वार्ड का नाम *</label>
+              <input type="text" id="reg-school" placeholder="जैसे: शासकीय उच्चतर माध्यमिक विद्यालय सिवनी मालवा" required />
+            </div>
+            <div class="form-group">
+              <label for="reg-captain">कोच / कप्तान / प्रभारी का नाम *</label>
+              <input type="text" id="reg-captain" placeholder="जैसे: राजेश शर्मा" required />
+            </div>
+            <div class="form-group">
+              <label for="reg-mobile">मोबाइल नंबर (10 अंक) *</label>
+              <input type="tel" id="reg-mobile" pattern="[0-9]{10}" maxlength="10" placeholder="9826100100" required />
+            </div>
+            <div class="form-group">
+              <label for="reg-age">उम्र श्रेणी *</label>
+              <select id="reg-age" required>
+                <option value="अंडर-14">अंडर-14</option>
+                <option value="अंडर-17">अंडर-17</option>
+                <option value="अंडर-19">अंडर-19</option>
+                <option value="ओपन">ओपन</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="reg-gender">वर्ग (लिंग) *</label>
+              <select id="reg-gender" required>
+                <option value="बालक-पुरुष">बालक-पुरुष</option>
+                <option value="बालिका-महिला">बालिका-महिला</option>
+              </select>
+            </div>
+            <div class="form-group full">
+              <label for="reg-members">टीम के सदस्यों के नाम (केवल टीम खेल के लिए - वैकल्पिक)</label>
+              <textarea id="reg-members" rows="2" placeholder="उदाहरण: रोहित, मोहित, अंकित, दीपक..."></textarea>
+            </div>
+          </div>
+
+          <div style="margin-top: 16px; display: flex; flex-wrap: wrap; gap: 10px;">
+            <button type="submit" id="btn-reg-submit" class="btn btn-primary">✅ पंजीयन सुरक्षित करें</button>
+            <button type="button" id="btn-reg-cancel-edit" class="btn btn-outline hidden" onclick="window.appCancelRegEdit()">रद्द करें</button>
+            <button type="reset" class="btn btn-outline" onclick="setTimeout(window.appPopulateRegSports, 10)">साफ़ करें</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- 3. PLAYERS & TEAMS LIST -->
+    <section id="tab-list" class="tab-panel">
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h2 class="card-title">खिलाड़ी एवं टीम सूची</h2>
+            <p class="card-subtitle">कुल दिखाए गए रिकॉर्ड: <strong id="list-count">0</strong> | पब्लिक व्यू में मोबाइल नंबर सुरक्षित रहते हैं।</p>
+          </div>
+          <div class="no-print" style="display:flex; gap:8px; flex-wrap:wrap;">
+            <button type="button" class="btn btn-outline" onclick="window.print()">🖨️ प्रिंट शीट</button>
+            <button type="button" class="btn btn-emerald admin-only hidden" onclick="window.appExportCSV()">📥 Excel (CSV) डाउनलोड</button>
+          </div>
+        </div>
+
+        <div class="form-grid no-print" style="margin-bottom: 14px;">
+          <div class="form-group">
+            <label for="list-search">खोजें (नाम, स्कूल, वार्ड, मोबाइल)</label>
+            <input type="text" id="list-search" placeholder="यहाँ लिखकर खोजें..." oninput="window.appRenderList()" />
+          </div>
+          <div class="form-group">
+            <label for="list-sport-filter">खेल से फ़िल्टर</label>
+            <select id="list-sport-filter" onchange="window.appRenderList()"></select>
+          </div>
+          <div class="form-group">
+            <label for="list-cat-filter">श्रेणी से फ़िल्टर</label>
+            <select id="list-cat-filter" onchange="window.appRenderList()">
+              <option value="ALL">सभी श्रेणियाँ</option>
+              <option value="स्कूली छात्र-छात्रा">स्कूली छात्र-छात्रा</option>
+              <option value="ओपन वर्ग">ओपन वर्ग</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="list-att-filter">उपस्थिति स्थिति</label>
+            <select id="list-att-filter" onchange="window.appRenderList()">
+              <option value="ALL">सभी</option>
+              <option value="PRESENT">केवल उपस्थित</option>
+              <option value="ABSENT">प्रतीक्षित</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>खिलाड़ी / टीम</th>
+                <th>श्रेणी</th>
+                <th>खेल</th>
+                <th>विद्यालय / वार्ड</th>
+                <th>कोच / कप्तान</th>
+                <th>मोबाइल</th>
+                <th>उम्र / वर्ग</th>
+                <th>उपस्थिति</th>
+                <th class="admin-only hidden no-print">कार्रवाई</th>
+              </tr>
+            </thead>
+            <tbody id="list-tbody"></tbody>
+          </table>
+          <div id="list-empty" class="empty-state hidden">कोई रिकॉर्ड नहीं मिला।</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. MATCHES & RESULTS -->
+    <section id="tab-matches" class="tab-panel">
+      <div class="card staff-only hidden no-print" id="match-form-card">
+        <div class="card-header">
+          <div>
+            <h2 class="card-title" id="match-form-heading">नया मैच / राउंड बनाएं</h2>
+            <p class="card-subtitle">खेल चुनते ही आमने-सामने (A बनाम B) या सामूहिक रैंकिंग (प्रथम/द्वितीय/तृतीय) फॉर्म अपने आप खुलेगा।</p>
+          </div>
+          <label class="checkbox-pill" id="manual-toggle-wrap">
+            <input type="checkbox" id="match-manual-toggle" onchange="window.appUpdateMatchFormMode()" />
+            अन्य / मैनुअल नाम लिखें
+          </label>
+        </div>
+
+        <div id="match-warn" class="alert alert-warning hidden"></div>
+
+        <form id="match-form" onsubmit="window.appSubmitMatch(event)">
+          <input type="hidden" id="match-edit-id" value="" />
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="match-sport">खेल / इवेंट चुनें *</label>
+              <select id="match-sport" required onchange="window.appUpdateMatchFormMode()"></select>
+            </div>
+            <div class="form-group">
+              <label for="match-round">राउंड / बैच का नाम *</label>
+              <input type="text" id="match-round" value="राउंड-1" placeholder="जैसे: सेमीफाइनल / फाइनल / बैच-1" required />
+            </div>
+            <div class="form-group">
+              <label for="match-date">तारीख़</label>
+              <input type="date" id="match-date" value="2027-01-12" />
+            </div>
+            <div class="form-group">
+              <label for="match-time">समय</label>
+              <input type="time" id="match-time" value="10:30" />
+            </div>
+            <div class="form-group">
+              <label for="match-ground">मैदान / कोर्ट नंबर</label>
+              <input type="text" id="match-ground" value="मुख्य मैदान" placeholder="जैसे: मुख्य मैदान / कोर्ट-1" />
+            </div>
+          </div>
+
+          <div id="h2h-fields" style="margin-top: 14px;">
+            <div class="form-grid">
+              <div class="form-group">
+                <label>टीम / खिलाड़ी A *</label>
+                <select id="h2h-a-select" onchange="window.appSyncWinnerDropdown()"></select>
+                <input type="text" id="h2h-a-text" class="hidden" placeholder="टीम A का नाम" oninput="window.appSyncWinnerDropdown()" />
+              </div>
+              <div class="form-group">
+                <label>टीम / खिलाड़ी B *</label>
+                <select id="h2h-b-select" onchange="window.appSyncWinnerDropdown()"></select>
+                <input type="text" id="h2h-b-text" class="hidden" placeholder="टीम B का नाम" oninput="window.appSyncWinnerDropdown()" />
+              </div>
+              <div class="form-group">
+                <label for="h2h-score-text-a">टीम A स्कोर विवरण</label>
+                <input type="text" id="h2h-score-text-a" placeholder="जैसे: 112/6 (10 ओवर)" />
+              </div>
+              <div class="form-group">
+                <label for="h2h-score-text-b">टीम B स्कोर विवरण</label>
+                <input type="text" id="h2h-score-text-b" placeholder="जैसे: 94/8 (10 ओवर)" />
+              </div>
+              <div class="form-group">
+                <label for="h2h-result-type">परिणाम का प्रकार</label>
+                <select id="h2h-result-type">
+                  <option value="">लाइव / आगामी</option>
+                  <option value="सामान्य जीत">सामान्य जीत</option>
+                  <option value="वॉक-ओवर">वॉक-ओवर</option>
+                  <option value="ड्रॉ/टाई">ड्रॉ / टाई</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="h2h-winner">विजेता चुनें</label>
+                <select id="h2h-winner"><option value="">-- अभी तय नहीं --</option></select>
+              </div>
+            </div>
+          </div>
+
+          <div id="group-fields" class="hidden" style="margin-top: 14px;">
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="grp-first">🥇 प्रथम स्थान (1st)</label>
+                <select id="grp-first"><option value="">-- चुनें --</option></select>
+              </div>
+              <div class="form-group">
+                <label for="grp-second">🥈 द्वितीय स्थान (2nd)</label>
+                <select id="grp-second"><option value="">-- चुनें --</option></select>
+              </div>
+              <div class="form-group">
+                <label for="grp-third">🥉 तृतीय स्थान (3rd)</label>
+                <select id="grp-third"><option value="">-- चुनें --</option></select>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-group" style="margin-top: 14px;">
+            <label for="match-note">जीत का अंतर / परिणाम विवरण (Victory Margin / Result Note)</label>
+            <input type="text" id="match-note" placeholder="जैसे: 18 रन से जीत / 4 विकेट से जीत / 2-0 सेट से जीत" />
+          </div>
+
+          <div style="margin-top: 16px; display: flex; flex-wrap: wrap; gap: 10px;">
+            <button type="submit" class="btn btn-primary">✅ मैच / परिणाम सुरक्षित करें</button>
+            <button type="button" id="btn-match-cancel" class="btn btn-outline hidden" onclick="window.appCancelMatchEdit()">रद्द करें</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h2 class="card-title">लाइव मैच एवं परिणाम सूची</h2>
+            <p class="card-subtitle">तारीख़, समय, मैदान, स्कोर और जीत के अंतर सहित पूरा विवरण</p>
+          </div>
+          <div class="no-print" style="min-width: 200px;">
+            <select id="match-filter-sport" onchange="window.appRenderMatches()"></select>
+          </div>
+        </div>
+        <div id="matches-grid" class="matches-grid"></div>
+      </div>
+    </section>
+
+    <!-- 5. WINNERS / MEDAL TALLY -->
+    <section id="tab-winners" class="tab-panel">
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h2 class="card-title">🥇 विजेता तालिका (Medal Tally)</h2>
+            <p class="card-subtitle">पुरस्कार वितरण समारोह में मंच से घोषणा हेतु तैयार सूची</p>
+          </div>
+          <button type="button" class="btn btn-navy no-print" onclick="window.print()">🖨️ विजेता सूची प्रिंट करें</button>
+        </div>
+        <div id="winners-grid" class="podium-grid"></div>
+      </div>
+    </section>
+
+    <!-- 6. CONTACTS / HELPDESK -->
+    <section id="tab-contacts" class="tab-panel">
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h2 class="card-title">📞 संपर्क सूत्र एवं हेल्पडेस्क</h2>
+            <p class="card-subtitle">खेल के नियम, समय या मैदान संबंधी जानकारी के लिए खेल प्रभारी / रेफरी से सीधे कॉल करें</p>
+          </div>
+        </div>
+        <div id="contacts-grid" class="contacts-grid"></div>
+      </div>
+    </section>
+
+    <!-- 7. SETTINGS (ADMIN ONLY) -->
+    <section id="tab-settings" class="tab-panel admin-only hidden">
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h2 class="card-title">⚙️ एडमिन सेटिंग्स</h2>
+            <p class="card-subtitle">सूचना पट्टी, पंजीयन लॉक, बैनर बैकग्राउंड, फुटर हेल्पडेस्क एवं पिन प्रबंधन</p>
+          </div>
+        </div>
+        <form id="settings-form" onsubmit="window.appSaveSettings(event)">
+          <div class="form-grid">
+            <div class="form-group">
+              <label>पंजीयन स्थिति (चालू / बंद)</label>
+              <label class="checkbox-pill" style="padding:10px 14px;">
+                <input type="checkbox" id="set-reg-open" checked />
+                पंजीयन चालू रखें (Registration Open)
+              </label>
+            </div>
+            <div class="form-group">
+              <label for="set-deadline">पंजीयन अंतिम तिथि (टेक्स्ट)</label>
+              <input type="text" id="set-deadline" value="8 जनवरी" />
+            </div>
+            <div class="form-group full">
+              <label for="set-notice">शीर्ष सूचना पट्टी (Notice Board)</label>
+              <input type="text" id="set-notice" />
+            </div>
+            <div class="form-group">
+              <label for="set-footer-helpline">हेल्पलाइन नंबर (फुटर हेतु)</label>
+              <input type="text" id="set-footer-helpline" placeholder="जैसे: 9826100001" />
+            </div>
+            <div class="form-group">
+              <label for="set-footer-office">कार्यालय फोन नंबर</label>
+              <input type="text" id="set-footer-office" placeholder="जैसे: 07570-222001" />
+            </div>
+            <div class="form-group">
+              <label for="set-footer-email">ईमेल</label>
+              <input type="text" id="set-footer-email" placeholder="nppseonimalwa@mp.gov.in" />
+            </div>
+            <div class="form-group">
+              <label for="set-footer-address">पता</label>
+              <input type="text" id="set-footer-address" placeholder="नगर पालिका परिषद, सिवनी मालवा (म.प्र.)" />
+            </div>
+            <div class="form-group">
+              <label for="set-admin-pin">नया एडमिन पिन (वैकल्पिक)</label>
+              <input type="password" id="set-admin-pin" placeholder="बदलने के लिए नया पिन लिखें" />
+            </div>
+            <div class="form-group">
+              <label for="set-ref-pin">नया रेफरी पिन (वैकल्पिक)</label>
+              <input type="password" id="set-ref-pin" placeholder="बदलने के लिए नया पिन लिखें" />
+            </div>
+            <div class="form-group full">
+              <label for="set-banner-bg">ऊपर के पोस्टर बैनर का बैकग्राउंड फोटो अपलोड करें</label>
+              <div style="display:flex; flex-wrap:wrap; gap:10px; align-items:center;">
+                <input type="file" id="set-banner-bg" accept="image/*" style="max-width:340px;" onchange="window.appUploadBannerBg(event)" />
+                <button type="button" class="btn btn-outline btn-sm" onclick="window.appClearBannerBg()">डिफ़ॉल्ट बैकग्राउंड वापस लाएं</button>
+              </div>
+            </div>
+          </div>
+          <div style="margin-top: 16px;">
+            <button type="submit" class="btn btn-primary">💾 सेटिंग्स सुरक्षित करें</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="card">
+        <h3 class="card-title" style="margin-bottom: 6px;">📞 रेफरी / खेल प्रभारी संपर्क जोड़ें</h3>
+        <form id="contact-form" onsubmit="window.appAddContact(event)" style="margin-bottom: 16px;">
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="cnt-sport">खेल का नाम *</label>
+              <select id="cnt-sport" required></select>
+            </div>
+            <div class="form-group">
+              <label for="cnt-name">नाम *</label>
+              <input type="text" id="cnt-name" placeholder="जैसे: श्री राजेश शर्मा" required />
+            </div>
+            <div class="form-group">
+              <label for="cnt-role">पद / जिम्मेदारी</label>
+              <input type="text" id="cnt-role" value="खेल प्रभारी / रेफरी" />
+            </div>
+            <div class="form-group">
+              <label for="cnt-phone">मोबाइल नंबर (10 अंक) *</label>
+              <input type="tel" id="cnt-phone" pattern="[0-9]{10}" maxlength="10" placeholder="9826100111" required />
+            </div>
+          </div>
+          <div style="margin-top: 12px;">
+            <button type="submit" class="btn btn-emerald">+ संपर्क जोड़ें</button>
+          </div>
+        </form>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>खेल</th>
+                <th>नाम</th>
+                <th>पद</th>
+                <th>मोबाइल</th>
+                <th>कार्रवाई</th>
+              </tr>
+            </thead>
+            <tbody id="admin-contacts-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3 class="card-title" style="margin-bottom: 10px;">डेटा बैकअप और रिस्टोर</h3>
+        <div style="display:flex; flex-wrap:wrap; gap:10px; align-items:center;">
+          <button type="button" class="btn btn-emerald" onclick="window.appBackupJSON()">📥 JSON बैकअप डाउनलोड</button>
+          <label class="btn btn-navy" style="cursor:pointer;">
+            📤 JSON रिस्टोर करें
+            <input type="file" accept="application/json" style="display:none;" onchange="window.appRestoreJSON(event)" />
+          </label>
+          <button type="button" class="btn btn-danger-sm" style="padding:10px 14px; font-size:13.5px;" onclick="window.appResetDemo()">🔄 डेमो डेटा रीसेट करें</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="app-footer">
+    <strong>आयोजक: नगर पालिका परिषद सिवनी मालवा</strong> | ब्लॉक खेल समन्वयक एवं समस्त विद्यालय स्पोर्ट्स शिक्षकगण (12 जनवरी से)
+    <div class="footer-contacts" id="footer-contact-info"></div>
+  </footer>
+
+  <!-- Login Modal -->
+  <div class="modal-backdrop" id="login-modal">
+    <div class="modal">
+      <div class="modal-title">🔐 एडमिन / रेफरी लॉगिन</div>
+      <div class="modal-hint">डिफ़ॉल्ट एडमिन पिन: <strong>1234</strong> | डिफ़ॉल्ट रेफरी पिन: <strong>5678</strong></div>
+      <form onsubmit="window.appSubmitLogin(event)">
+        <div class="form-group" style="margin-bottom: 14px;">
+          <label for="login-pin">4-अंकों का पिन दर्ज करें</label>
+          <input type="password" id="login-pin" placeholder="पिन लिखें..." required />
+        </div>
+        <div id="login-error" class="alert alert-error hidden" style="margin-bottom: 12px;">गलत पिन! कृपया पुनः प्रयास करें।</div>
+        <div style="display:flex; gap:10px; justify-content:flex-end;">
+          <button type="button" class="btn btn-outline" onclick="window.appCloseLogin()">रद्द करें</button>
+          <button type="submit" class="btn btn-primary">लॉगिन करें</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      var K_REGS = 'nvkm_v3_regs';
+      var K_MATCHES = 'nvkm_v3_matches';
+      var K_SETTINGS = 'nvkm_v3_settings';
+      var K_CONTACTS = 'nvkm_v3_contacts';
+
+      var SCHOOL_SPORTS = ['क्रिकेट', 'वॉलीबॉल', 'शतरंज', 'कबड्डी', 'खो-खो', 'एथलेटिक्स', 'टेबल टेनिस', 'बैडमिंटन', 'कराटे', 'पिट्टू'];
+      var OPEN_SPORTS = ['कुर्सी दौड़', 'रस्साकसी', 'पतंग प्रतियोगिता', 'योगा'];
+      var ALL_SPORTS = SCHOOL_SPORTS.concat(OPEN_SPORTS);
+      var GROUP_SPORTS = ['कुर्सी दौड़', 'पतंग प्रतियोगिता', 'योगा', 'एथलेटिक्स'];
+
+      var DEFAULT_SETTINGS = {
+        notice: 'स्वामी विवेकानंद जयंती पर आयोजित खेल महोत्सव | पंजीयन अंतिम तिथि: 8 जनवरी | आयोजन: 12 जनवरी से, खेल मैदान',
+        regOpen: true,
+        deadline: '8 जनवरी',
+        adminPin: '1234',
+        refPin: '5678',
+        bannerBg: '',
+        footerHelpline: '9826100001 (ब्लॉक खेल समन्वयक)',
+        footerOffice: '07570-222001',
+        footerEmail: 'nppseonimalwa@mp.gov.in',
+        footerAddress: 'नगर पालिका परिषद, सिवनी मालवा (म.प्र.)'
+      };
+
+      var DEFAULT_REGS = [
+        { id: 'r1', category: 'स्कूली छात्र-छात्रा', sport: 'क्रिकेट', name: 'शासकीय उ.मा.वि. सिवनी मालवा XI', school: 'शासकीय उ.मा.वि. सिवनी मालवा', captain: 'राजेश शर्मा', mobile: '9826100101', age: 'अंडर-19', gender: 'बालक-पुरुष', members: 'आरव, रोहित, मोहित, दीपक, अंकित', present: true },
+        { id: 'r2', category: 'स्कूली छात्र-छात्रा', sport: 'क्रिकेट', name: 'सेंट थॉमस इलेवन', school: 'सेंट थॉमस स्कूल', captain: 'अमित तिवारी', mobile: '9826100102', age: 'अंडर-19', gender: 'बालक-पुरुष', members: 'सौरभ, विकास, नीरज, करण, यश', present: true },
+        { id: 'r3', category: 'स्कूली छात्र-छात्रा', sport: 'कबड्डी', name: 'सरस्वती शिशु मंदिर टीम', school: 'सरस्वती शिशु मंदिर', captain: 'मनोज दुबे', mobile: '9826100103', age: 'अंडर-17', gender: 'बालक-पुरुष', members: 'सुमित, राहुल, विवेक, सागर', present: true },
+        { id: 'r4', category: 'स्कूली छात्र-छात्रा', sport: 'कबड्डी', name: 'मॉडल स्कूल कबड्डी दल', school: 'मॉडल स्कूल सिवनी मालवा', captain: 'दिनेश वर्मा', mobile: '9826100104', age: 'अंडर-17', gender: 'बालक-पुरुष', members: 'अजय, विजय, आकाश, पंकज', present: false },
+        { id: 'r5', category: 'स्कूली छात्र-छात्रा', sport: 'खो-खो', name: 'कन्या उ.मा.वि. खो-खो टीम', school: 'कन्या उ.मा.वि. सिवनी मालवा', captain: 'अनीता पटेल', mobile: '9826100105', age: 'अंडर-17', gender: 'बालिका-महिला', members: 'प्रिया, नेहा, पूजा, अंजलि', present: true },
+        { id: 'r6', category: 'स्कूली छात्र-छात्रा', sport: 'खो-खो', name: 'नवजागृति गर्ल्स टीम', school: 'नवजागृति विद्यालय', captain: 'रेखा चौहान', mobile: '9826100106', age: 'अंडर-17', gender: 'बालिका-महिला', members: 'रिया, सिमरन, खुशी, तनु', present: true },
+        { id: 'r7', category: 'ओपन वर्ग', sport: 'कुर्सी दौड़', name: 'सुनीता शर्मा', school: 'वार्ड क्रमांक 04', captain: 'स्वयं', mobile: '9425100201', age: 'ओपन', gender: 'बालिका-महिला', members: '', present: true },
+        { id: 'r8', category: 'ओपन वर्ग', sport: 'कुर्सी दौड़', name: 'कविता वर्मा', school: 'वार्ड क्रमांक 07', captain: 'स्वयं', mobile: '9425100202', age: 'ओपन', gender: 'बालिका-महिला', members: '', present: true },
+        { id: 'r9', category: 'ओपन वर्ग', sport: 'कुर्सी दौड़', name: 'रेखा पटेल', school: 'वार्ड क्रमांक 11', captain: 'स्वयं', mobile: '9425100203', age: 'ओपन', gender: 'बालिका-महिला', members: '', present: true },
+        { id: 'r10', category: 'ओपन वर्ग', sport: 'रस्साकसी', name: 'नर्मदा युवा दल', school: 'वार्ड क्रमांक 02', captain: 'राकेश साहू', mobile: '9425100204', age: 'ओपन', gender: 'बालक-पुरुष', members: 'राकेश, सुनील, अशोक, देवेंद्र', present: true },
+        { id: 'r11', category: 'ओपन वर्ग', sport: 'रस्साकसी', name: 'सिवनी मालवा स्टार', school: 'वार्ड क्रमांक 09', captain: 'जितेंद्र यादव', mobile: '9425100205', age: 'ओपन', gender: 'बालक-पुरुष', members: 'जितेंद्र, नरेंद्र, मनीष, संतोष', present: false }
+      ];
+
+      var DEFAULT_MATCHES = [
+        {
+          id: 'm1', type: 'h2h', sport: 'क्रिकेट', round: 'फाइनल', date: '2027-01-12', time: '10:00', ground: 'मुख्य मैदान',
+          teamA: 'शासकीय उ.मा.वि. सिवनी मालवा XI', scoreA: 112, scoreTextA: '112/6 (10 ओवर)',
+          teamB: 'सेंट थॉमस इलेवन', scoreB: 94, scoreTextB: '94/8 (10 ओवर)',
+          resultType: 'सामान्य जीत', winner: 'शासकीय उ.मा.वि. सिवनी मालवा XI',
+          note: 'शासकीय उ.मा.वि. सिवनी मालवा XI ने 18 रन से जीत दर्ज की'
+        },
+        {
+          id: 'm2', type: 'h2h', sport: 'कबड्डी', round: 'सेमीफाइनल', date: '2027-01-12', time: '13:30', ground: 'कोर्ट-1',
+          teamA: 'सरस्वती शिशु मंदिर टीम', scoreA: 0, scoreTextA: '',
+          teamB: 'मॉडल स्कूल कबड्डी दल', scoreB: 0, scoreTextB: '',
+          resultType: 'वॉक-ओवर', winner: 'सरस्वती शिशु मंदिर टीम',
+          note: 'मॉडल स्कूल टीम के अनुपस्थित रहने के कारण सरस्वती शिशु मंदिर को वॉक-ओवर से विजेता घोषित किया गया'
+        },
+        {
+          id: 'm3', type: 'group', sport: 'कुर्सी दौड़', round: 'फाइनल राउंड (महिला ओपन)', date: '2027-01-13', time: '11:00', ground: 'मंच के सामने',
+          first: 'सुनीता शर्मा', second: 'कविता वर्मा', third: 'रेखा पटेल',
+          note: '15 प्रतिभागियों के बीच रोमांचक फाइनल राउंड संपन्न हुआ'
+        }
+      ];
+
+      var DEFAULT_CONTACTS = [
+        { id: 'c1', sport: 'क्रिकेट', name: 'श्री राजेश शर्मा', role: 'मुख्य रेफरी (क्रिकेट)', phone: '9826100111' },
+        { id: 'c2', sport: 'कबड्डी', name: 'श्री मनोज दुबे', role: 'खेल प्रभारी (कबड्डी)', phone: '9826100112' },
+        { id: 'c3', sport: 'खो-खो', name: 'सुश्री अनीता पटेल', role: 'रेफरी (खो-खो)', phone: '9826100113' },
+        { id: 'c4', sport: 'शतरंज', name: 'श्री विवेक जोशी', role: 'समन्वयक (शतरंज)', phone: '9826100114' },
+        { id: 'c5', sport: 'कुर्सी दौड़', name: 'श्रीमती रेखा वर्मा', role: 'प्रभारी (ओपन वर्ग)', phone: '9425100115' }
+      ];
+
+      function safeLoad(key, fallback) {
+        try {
+          if (window.localStorage) {
+            var raw = window.localStorage.getItem(key);
+            if (raw) return JSON.parse(raw);
+          }
+        } catch (e) {}
+        return JSON.parse(JSON.stringify(fallback));
+      }
+
+      function safeSave(key, data) {
+        try {
+          if (window.localStorage) {
+            window.localStorage.setItem(key, JSON.stringify(data));
+          }
+        } catch (e) {}
+      }
+
+      var settings = Object.assign({}, DEFAULT_SETTINGS, safeLoad(K_SETTINGS, DEFAULT_SETTINGS));
+      var registrations = safeLoad(K_REGS, DEFAULT_REGS);
+      var matches = safeLoad(K_MATCHES, DEFAULT_MATCHES);
+      var contacts = safeLoad(K_CONTACTS, DEFAULT_CONTACTS);
+      var currentRole = 'public';
+
+      function persistAll() {
+        safeSave(K_REGS, registrations);
+        safeSave(K_MATCHES, matches);
+        safeSave(K_SETTINGS, settings);
+        safeSave(K_CONTACTS, contacts);
+      }
+
+      function esc(s) {
+        return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+          return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+        });
+      }
+
+      function maskMobile(num) {
+        var s = String(num || '');
+        if (s.length >= 10) return s.slice(0, 2) + '******' + s.slice(-2);
+        return '******';
+      }
+
+      function isGroupSport(sport) { return GROUP_SPORTS.indexOf(sport) !== -1; }
+
+      function toast(msg, type) {
+        var box = document.getElementById('toast-box');
+        if (!box) return;
+        var el = document.createElement('div');
+        el.className = 'toast' + (type ? ' ' + type : '');
+        el.textContent = msg;
+        box.appendChild(el);
+        setTimeout(function () { if (el.parentNode) el.parentNode.removeChild(el); }, 3200);
+      }
+
+      function syncHeaderAndFooter() {
+        document.getElementById('notice-banner').textContent = settings.notice;
+        document.getElementById('reg-deadline-label').textContent = settings.deadline;
+        var poster = document.getElementById('hero-poster');
+        if (poster) {
+          if (settings.bannerBg) {
+            poster.style.backgroundImage = 'url("' + settings.bannerBg + '")';
+            poster.classList.add('has-bg');
+          } else {
+            poster.style.backgroundImage = '';
+            poster.classList.remove('has-bg');
+          }
+        }
+        var fInfo = document.getElementById('footer-contact-info');
+        if (fInfo) {
+          var parts = [];
+          if (settings.footerHelpline) parts.push('<span>📞 हेल्पलाइन: ' + esc(settings.footerHelpline) + '</span>');
+          if (settings.footerOffice) parts.push('<span>🏢 कार्यालय: ' + esc(settings.footerOffice) + '</span>');
+          if (settings.footerEmail) parts.push('<span>✉️ ' + esc(settings.footerEmail) + '</span>');
+          if (settings.footerAddress) parts.push('<span>📍 ' + esc(settings.footerAddress) + '</span>');
+          fInfo.innerHTML = parts.join('');
+        }
+        var isEditing = Boolean(document.getElementById('reg-edit-id').value);
+        var locked = !settings.regOpen && currentRole !== 'admin' && !isEditing;
+        document.getElementById('reg-closed-alert').classList.toggle('hidden', !locked);
+        document.getElementById('btn-reg-submit').disabled = locked;
+      }
+
+      function applyRoleUI() {
+        var badge = document.getElementById('role-badge');
+        badge.className = 'role-badge';
+        if (currentRole === 'admin') {
+          badge.textContent = 'एडमिन मोड';
+          badge.classList.add('admin');
+          document.getElementById('btn-open-login').classList.add('hidden');
+          document.getElementById('btn-logout').classList.remove('hidden');
+        } else if (currentRole === 'referee') {
+          badge.textContent = 'रेफरी मोड';
+          badge.classList.add('referee');
+          document.getElementById('btn-open-login').classList.add('hidden');
+          document.getElementById('btn-logout').classList.remove('hidden');
+        } else {
+          badge.textContent = 'पब्लिक व्यू';
+          document.getElementById('btn-open-login').classList.remove('hidden');
+          document.getElementById('btn-logout').classList.add('hidden');
+        }
+
+        var adminEls = document.querySelectorAll('.admin-only');
+        for (var i = 0; i < adminEls.length; i++) {
+          adminEls[i].classList.toggle('hidden', currentRole !== 'admin');
+        }
+        var staffEls = document.querySelectorAll('.staff-only');
+        for (var j = 0; j < staffEls.length; j++) {
+          staffEls[j].classList.toggle('hidden', currentRole === 'public');
+        }
+        syncHeaderAndFooter();
+        renderList();
+        renderMatches();
+        renderSettings();
+      }
+
+      window.appSwitchTab = function (name) {
+        var btns = document.querySelectorAll('.tab-btn');
+        for (var i = 0; i < btns.length; i++) {
+          btns[i].classList.toggle('active', btns[i].getAttribute('data-tab') === name);
+        }
+        var panels = document.querySelectorAll('.tab-panel');
+        for (var j = 0; j < panels.length; j++) {
+          panels[j].classList.toggle('active', panels[j].id === 'tab-' + name);
+        }
+        if (name === 'dashboard') renderDashboard();
+        if (name === 'register') syncHeaderAndFooter();
+        if (name === 'list') renderList();
+        if (name === 'matches') { window.appUpdateMatchFormMode(); renderMatches(); }
+        if (name === 'winners') renderWinners();
+        if (name === 'contacts') renderContacts();
+        if (name === 'settings') { renderSettings(); renderContacts(); }
+      };
+
+      window.appPopulateRegSports = function () {
+        var checked = document.querySelector('input[name="regCategory"]:checked');
+        var cat = checked ? checked.value : 'स्कूली छात्र-छात्रा';
+        var list = cat === 'ओपन वर्ग' ? OPEN_SPORTS : SCHOOL_SPORTS;
+        document.getElementById('reg-sport').innerHTML = list.map(function (s) {
+          return '<option value="' + esc(s) + '">' + esc(s) + '</option>';
+        }).join('');
+      };
+
+      function renderDashboard() {
+        var total = registrations.length;
+        var school = registrations.filter(function (r) { return r.category !== 'ओपन वर्ग'; }).length;
+        var open = total - school;
+        var present = registrations.filter(function (r) { return Boolean(r.present); }).length;
+        var completed = matches.filter(function (m) {
+          return m.type === 'group' ? Boolean(m.first || m.second || m.third) : Boolean(m.winner || m.resultType === 'ड्रॉ/टाई');
+        }).length;
+
+        document.getElementById('kpi-total').textContent = total;
+        document.getElementById('kpi-school-open').textContent = 'स्कूली: ' + school + ' | ओपन: ' + open;
+        document.getElementById('kpi-present').textContent = present;
+        document.getElementById('kpi-school').textContent = school;
+        document.getElementById('kpi-completed').textContent = completed;
+        document.getElementById('kpi-total-matches').textContent = 'कुल मैच: ' + matches.length;
+
+        var counts = {};
+        ALL_SPORTS.forEach(function (s) { counts[s] = 0; });
+        registrations.forEach(function (r) { counts[r.sport] = (counts[r.sport] || 0) + 1; });
+
+        document.getElementById('sport-summary-grid').innerHTML = ALL_SPORTS.map(function (s) {
+          var isSch = SCHOOL_SPORTS.indexOf(s) !== -1;
+          return '<div class="sport-item"><div><span class="sport-name">' + esc(s) + '</span><span class="sport-cat">' + (isSch ? 'स्कूली वर्ग' : 'ओपन वर्ग') + '</span></div><span class="sport-count">' + (counts[s] || 0) + '</span></div>';
+        }).join('');
+
+        var schoolMap = {};
+        registrations.forEach(function (r) {
+          var key = (r.school || 'अन्य').trim();
+          if (!schoolMap[key]) schoolMap[key] = { name: key, category: r.category, total: 0, present: 0 };
+          schoolMap[key].total++;
+          if (r.present) schoolMap[key].present++;
+        });
+        var rows = Object.keys(schoolMap).map(function (k) { return schoolMap[k]; }).sort(function (a, b) { return b.total - a.total; });
+        document.getElementById('school-summary-tbody').innerHTML = rows.map(function (s, idx) {
+          return '<tr><td>' + (idx + 1) + '</td><td><strong>' + esc(s.name) + '</strong></td><td><span class="badge ' + (s.category === 'ओपन वर्ग' ? 'badge-open' : 'badge-school') + '">' + esc(s.category) + '</span></td><td><strong>' + s.total + '</strong></td><td>' + s.present + '</td></tr>';
+        }).join('');
+      }
+
+      window.appRenderList = renderList;
+      function renderList() {
+        var q = document.getElementById('list-search').value.trim().toLowerCase();
+        var sp = document.getElementById('list-sport-filter').value;
+        var cat = document.getElementById('list-cat-filter').value;
+        var att = document.getElementById('list-att-filter').value;
+
+        var filtered = registrations.filter(function (r) {
+          if (sp !== 'ALL' && r.sport !== sp) return false;
+          if (cat !== 'ALL' && r.category !== cat) return false;
+          if (att === 'PRESENT' && !r.present) return false;
+          if (att === 'ABSENT' && r.present) return false;
+          if (q) {
+            var mobMatch = currentRole === 'admin' && String(r.mobile).indexOf(q) !== -1;
+            return r.name.toLowerCase().indexOf(q) !== -1 || r.school.toLowerCase().indexOf(q) !== -1 || r.captain.toLowerCase().indexOf(q) !== -1 || mobMatch;
+          }
+          return true;
+        });
+
+        document.getElementById('list-count').textContent = filtered.length;
+        var tbody = document.getElementById('list-tbody');
+        var empty = document.getElementById('list-empty');
+        if (!filtered.length) {
+          tbody.innerHTML = '';
+          empty.classList.remove('hidden');
+          return;
+        }
+        empty.classList.add('hidden');
+
+        var canCheckin = currentRole === 'admin' || currentRole === 'referee';
+        tbody.innerHTML = filtered.map(function (r) {
+          var mobileDisplay = (currentRole === 'admin' || currentRole === 'referee') ? esc(r.mobile) : esc(maskMobile(r.mobile));
+          var attHtml = canCheckin
+            ? '<button type="button" class="btn-att ' + (r.present ? 'present' : '') + '" onclick="window.appToggleAtt(\'' + esc(r.id) + '\')">' + (r.present ? '✅ उपस्थित' : '⏳ प्रतीक्षित') + '</button>'
+            : '<span class="badge ' + (r.present ? 'badge-done' : 'badge-draw') + '">' + (r.present ? 'उपस्थित' : 'प्रतीक्षित') + '</span>';
+
+          var actionTd = currentRole === 'admin'
+            ? '<td class="no-print" style="white-space:nowrap;"><button type="button" class="btn-edit-sm" onclick="window.appEditReg(\'' + esc(r.id) + '\')">सुधारें</button> <button type="button" class="btn-danger-sm" onclick="window.appDelReg(\'' + esc(r.id) + '\')">हटाएं</button></td>'
+            : '';
+
+          return (
+            '<tr>' +
+              '<td><strong>' + esc(r.name) + '</strong>' + (r.members ? '<div style="font-size:11px;color:#64748b;">सदस्य: ' + esc(r.members) + '</div>' : '') + '</td>' +
+              '<td><span class="badge ' + (r.category === 'ओपन वर्ग' ? 'badge-open' : 'badge-school') + '">' + esc(r.category) + '</span></td>' +
+              '<td><span class="badge badge-navy">' + esc(r.sport) + '</span></td>' +
+              '<td>' + esc(r.school) + '</td>' +
+              '<td>' + esc(r.captain) + '</td>' +
+              '<td>' + mobileDisplay + '</td>' +
+              '<td>' + esc(r.age) + ' / ' + esc(r.gender) + '</td>' +
+              '<td>' + attHtml + '</td>' +
+              actionTd +
+            '</tr>'
+          );
+        }).join('');
+      }
+
+      window.appUpdateMatchFormMode = function () {
+        var sport = document.getElementById('match-sport').value;
+        var grpMode = isGroupSport(sport);
+        var isManual = document.getElementById('match-manual-toggle').checked;
+        var warn = document.getElementById('match-warn');
+
+        document.getElementById('h2h-fields').classList.toggle('hidden', grpMode);
+        document.getElementById('group-fields').classList.toggle('hidden', !grpMode);
+        document.getElementById('manual-toggle-wrap').classList.toggle('hidden', grpMode);
+
+        var entries = registrations.filter(function (r) { return r.sport === sport; });
+        var optHtml = entries.map(function (r) {
+          return '<option value="' + esc(r.name) + '">' + esc(r.name) + ' (' + esc(r.school) + ')</option>';
+        }).join('');
+
+        if (grpMode) {
+          warn.classList.add('hidden');
+          ['grp-first', 'grp-second', 'grp-third'].forEach(function (id) {
+            var el = document.getElementById(id);
+            var prev = el.value;
+            el.innerHTML = '<option value="">-- चुनें --</option>' + optHtml;
+            if (prev) el.value = prev;
+          });
+          return;
+        }
+
+        var selA = document.getElementById('h2h-a-select');
+        var selB = document.getElementById('h2h-b-select');
+        var txtA = document.getElementById('h2h-a-text');
+        var txtB = document.getElementById('h2h-b-text');
+
+        selA.classList.toggle('hidden', isManual);
+        selB.classList.toggle('hidden', isManual);
+        txtA.classList.toggle('hidden', !isManual);
+        txtB.classList.toggle('hidden', !isManual);
+
+        if (!isManual) {
+          selA.innerHTML = entries.length ? optHtml : '<option value="">-- कोई पंजीयन नहीं --</option>';
+          selB.innerHTML = entries.length ? optHtml : '<option value="">-- कोई पंजीयन नहीं --</option>';
+          if (entries.length >= 2) {
+            selA.value = entries[0].name;
+            selB.value = entries[1].name;
+            warn.classList.add('hidden');
+          } else {
+            warn.textContent = '⚠️ इस खेल में अभी 2 से कम पंजीयन हैं। कृपया नया पंजीयन जोड़ें या "अन्य / मैनुअल नाम लिखें" चुनें।';
+            warn.classList.remove('hidden');
+          }
+        } else {
+          warn.classList.add('hidden');
+        }
+        window.appSyncWinnerDropdown();
+      };
+
+      window.appSyncWinnerDropdown = function () {
+        var isManual = document.getElementById('match-manual-toggle').checked;
+        var a = (isManual ? document.getElementById('h2h-a-text').value : document.getElementById('h2h-a-select').value).trim();
+        var b = (isManual ? document.getElementById('h2h-b-text').value : document.getElementById('h2h-b-select').value).trim();
+        var wSel = document.getElementById('h2h-winner');
+        var prev = wSel.value;
+        wSel.innerHTML = '<option value="">-- अभी तय नहीं --</option>' +
+          (a ? '<option value="' + esc(a) + '">' + esc(a) + '</option>' : '') +
+          (b ? '<option value="' + esc(b) + '">' + esc(b) + '</option>' : '');
+        if (prev) wSel.value = prev;
+      };
+
+      window.appRenderMatches = renderMatches;
+      function renderMatches() {
+        var fSport = document.getElementById('match-filter-sport').value;
+        var list = matches.filter(function (m) { return fSport === 'ALL' || m.sport === fSport; });
+        var grid = document.getElementById('matches-grid');
+
+        if (!list.length) {
+          grid.innerHTML = '<div class="empty-state" style="grid-column:1/-1;">कोई मैच / परिणाम उपलब्ध नहीं है।</div>';
+          return;
+        }
+
+        var canEdit = currentRole === 'admin' || currentRole === 'referee';
+
+        grid.innerHTML = list.map(function (m) {
+          var meta = '<div class="match-meta">' +
+            (m.date ? '<span>📅 ' + esc(m.date) + '</span>' : '') +
+            (m.time ? '<span>⏰ ' + esc(m.time) + '</span>' : '') +
+            (m.ground ? '<span>📍 ' + esc(m.ground) + '</span>' : '') +
+          '</div>';
+
+          var staffBtns = canEdit
+            ? '<div class="no-print" style="display:flex; gap:8px; flex-wrap:wrap; margin-top:4px; border-top:1px dashed #cbd5e1; padding-top:8px;">' +
+                '<button type="button" class="btn-edit-sm" onclick="window.appEditMatch(\'' + esc(m.id) + '\')">✏️ अपडेट / परिणाम</button>' +
+                (currentRole === 'admin' ? '<button type="button" class="btn-danger-sm" style="margin-left:auto;" onclick="window.appDelMatch(\'' + esc(m.id) + '\')">हटाएं</button>' : '') +
+              '</div>'
+            : '';
+
+          if (m.type === 'group') {
+            var isDone = Boolean(m.first || m.second || m.third);
+            return (
+              '<div class="match-card ' + (isDone ? 'completed' : '') + '">' +
+                '<div style="display:flex; justify-content:space-between; gap:6px; flex-wrap:wrap;">' +
+                  '<div><span class="badge badge-navy">' + esc(m.sport) + '</span> <span class="badge badge-round">' + esc(m.round) + '</span></div>' +
+                  '<span class="badge ' + (isDone ? 'badge-done' : 'badge-live') + '">' + (isDone ? '🏆 परिणाम घोषित' : '⏳ प्रतीक्षित') + '</span>' +
+                '</div>' +
+                meta +
+                '<div class="medal-row gold"><span>🥇 प्रथम (1st)</span><span>' + esc(m.first || '-') + '</span></div>' +
+                '<div class="medal-row silver"><span>🥈 द्वितीय (2nd)</span><span>' + esc(m.second || '-') + '</span></div>' +
+                '<div class="medal-row bronze"><span>🥉 तृतीय (3rd)</span><span>' + esc(m.third || '-') + '</span></div>' +
+                (m.note ? '<div class="result-note-box">' + esc(m.note) + '</div>' : '') +
+                staffBtns +
+              '</div>'
+            );
+          }
+
+          var isH2hDone = Boolean(m.winner || m.resultType === 'ड्रॉ/टाई');
+          var badgeType = m.resultType === 'वॉक-ओवर' ? 'badge-walkover' : (m.resultType === 'ड्रॉ/टाई' ? 'badge-draw' : (isH2hDone ? 'badge-done' : 'badge-live'));
+          var badgeText = m.resultType || (isH2hDone ? 'पूर्ण' : 'लाइव / आगामी');
+
+          var scA = canEdit
+            ? '<div class="score-controls no-print"><button type="button" class="score-btn" onclick="window.appChangeScore(\'' + esc(m.id) + '\',\'A\',-1)">−</button><span class="score-val">' + m.scoreA + '</span><button type="button" class="score-btn plus" onclick="window.appChangeScore(\'' + esc(m.id) + '\',\'A\',1)">+</button></div>'
+            : '<span class="score-val">' + m.scoreA + '</span>';
+
+          var scB = canEdit
+            ? '<div class="score-controls no-print"><button type="button" class="score-btn" onclick="window.appChangeScore(\'' + esc(m.id) + '\',\'B\',-1)">−</button><span class="score-val">' + m.scoreB + '</span><button type="button" class="score-btn plus" onclick="window.appChangeScore(\'' + esc(m.id) + '\',\'B\',1)">+</button></div>'
+            : '<span class="score-val">' + m.scoreB + '</span>';
+
+          return (
+            '<div class="match-card ' + (isH2hDone ? 'completed' : '') + '">' +
+              '<div style="display:flex; justify-content:space-between; gap:6px; flex-wrap:wrap;">' +
+                '<div><span class="badge badge-navy">' + esc(m.sport) + '</span> <span class="badge badge-round">' + esc(m.round) + '</span></div>' +
+                '<span class="badge ' + badgeType + '">' + esc(badgeText) + '</span>' +
+              '</div>' +
+              meta +
+              '<div class="team-row ' + (m.winner === m.teamA ? 'winner-row' : '') + '">' +
+                '<div><div class="team-name">' + esc(m.teamA) + (m.winner === m.teamA ? ' 🏆' : '') + '</div>' + (m.scoreTextA ? '<div class="score-sub">' + esc(m.scoreTextA) + '</div>' : '') + '</div>' +
+                scA +
+              '</div>' +
+              '<div class="team-row ' + (m.winner === m.teamB ? 'winner-row' : '') + '">' +
+                '<div><div class="team-name">' + esc(m.teamB) + (m.winner === m.teamB ? ' 🏆' : '') + '</div>' + (m.scoreTextB ? '<div class="score-sub">' + esc(m.scoreTextB) + '</div>' : '') + '</div>' +
+                scB +
+              '</div>' +
+              (m.note ? '<div class="result-note-box">' + esc(m.note) + '</div>' : '') +
+              staffBtns +
+            '</div>'
+          );
+        }).join('');
+      }
+
+      function renderWinners() {
+        var grid = document.getElementById('winners-grid');
+        var done = matches.filter(function (m) {
+          return m.type === 'group' ? Boolean(m.first || m.second || m.third) : Boolean(m.winner);
+        });
+        if (!done.length) {
+          grid.innerHTML = '<div class="empty-state" style="grid-column:1/-1;">अभी तक किसी मैच का अंतिम परिणाम घोषित नहीं हुआ है।</div>';
+          return;
+        }
+        grid.innerHTML = done.map(function (m) {
+          if (m.type === 'group') {
+            return (
+              '<div class="podium-card">' +
+                '<div><span class="badge badge-navy">' + esc(m.sport) + '</span> <span class="badge badge-round">' + esc(m.round) + '</span></div>' +
+                '<div class="medal-row gold"><span>🥇 प्रथम (1st)</span><span>' + esc(m.first || '-') + '</span></div>' +
+                '<div class="medal-row silver"><span>🥈 द्वितीय (2nd)</span><span>' + esc(m.second || '-') + '</span></div>' +
+                '<div class="medal-row bronze"><span>🥉 तृतीय (3rd)</span><span>' + esc(m.third || '-') + '</span></div>' +
+                (m.note ? '<div style="margin-top:8px;font-size:12px;color:#475569;font-weight:600;">' + esc(m.note) + '</div>' : '') +
+              '</div>'
+            );
+          }
+          var runnerUp = m.winner === m.teamA ? m.teamB : m.teamA;
+          return (
+            '<div class="podium-card">' +
+              '<div><span class="badge badge-navy">' + esc(m.sport) + '</span> <span class="badge badge-round">' + esc(m.round) + '</span></div>' +
+              '<div class="medal-row gold"><span>🏆 विजेता</span><span>' + esc(m.winner) + '</span></div>' +
+              '<div class="medal-row silver"><span>🥈 उपविजेता</span><span>' + esc(runnerUp) + '</span></div>' +
+              (m.note ? '<div style="margin-top:8px;font-size:12px;color:#475569;font-weight:600;">' + esc(m.note) + '</div>' : '') +
+            '</div>'
+          );
+        }).join('');
+      }
+
+      function renderContacts() {
+        var grid = document.getElementById('contacts-grid');
+        if (grid) {
+          grid.innerHTML = contacts.length
+            ? contacts.map(function (c) {
+                return (
+                  '<div class="contact-card">' +
+                    '<div><span class="badge badge-navy">' + esc(c.sport) + '</span></div>' +
+                    '<div class="contact-name">' + esc(c.name) + '</div>' +
+                    '<div class="contact-role">' + esc(c.role || 'खेल प्रभारी / रेफरी') + '</div>' +
+                    '<a class="btn-call" href="tel:' + esc(c.phone) + '">📞 कॉल करें: ' + esc(c.phone) + '</a>' +
+                  '</div>'
+                );
+              }).join('')
+            : '<div class="empty-state" style="grid-column:1/-1;">अभी कोई संपर्क सूत्र नहीं जोड़ा गया है।</div>';
+        }
+        var tbody = document.getElementById('admin-contacts-tbody');
+        if (tbody) {
+          tbody.innerHTML = contacts.length
+            ? contacts.map(function (c) {
+                return '<tr><td><span class="badge badge-navy">' + esc(c.sport) + '</span></td><td><strong>' + esc(c.name) + '</strong></td><td>' + esc(c.role || '-') + '</td><td>' + esc(c.phone) + '</td><td><button type="button" class="btn-danger-sm" onclick="window.appDelContact(\'' + esc(c.id) + '\')">हटाएं</button></td></tr>';
+              }).join('')
+            : '<tr><td colspan="5" style="text-align:center;color:#64748b;">कोई संपर्क उपलब्ध नहीं है।</td></tr>';
+        }
+      }
+
+      function renderSettings() {
+        document.getElementById('set-reg-open').checked = Boolean(settings.regOpen);
+        document.getElementById('set-deadline').value = settings.deadline || '8 जनवरी';
+        document.getElementById('set-notice').value = settings.notice || '';
+        document.getElementById('set-footer-helpline').value = settings.footerHelpline || '';
+        document.getElementById('set-footer-office').value = settings.footerOffice || '';
+        document.getElementById('set-footer-email').value = settings.footerEmail || '';
+        document.getElementById('set-footer-address').value = settings.footerAddress || '';
+      }
+
+      window.appOpenLogin = function () {
+        document.getElementById('login-pin').value = '';
+        document.getElementById('login-error').classList.add('hidden');
+        document.getElementById('login-modal').classList.add('show');
+        document.getElementById('login-pin').focus();
+      };
+      window.appCloseLogin = function () { document.getElementById('login-modal').classList.remove('show'); };
+      window.appSubmitLogin = function (e) {
+        e.preventDefault();
+        var pin = document.getElementById('login-pin').value.trim();
+        if (pin === settings.adminPin) {
+          currentRole = 'admin';
+          window.appCloseLogin();
+          applyRoleUI();
+          toast('✅ एडमिन मोड सक्रिय हो गया!');
+        } else if (pin === settings.refPin) {
+          currentRole = 'referee';
+          window.appCloseLogin();
+          applyRoleUI();
+          toast('✅ रेफरी मोड सक्रिय हो गया!', 'info');
+        } else {
+          document.getElementById('login-error').classList.remove('hidden');
+        }
+      };
+      window.appLogout = function () {
+        currentRole = 'public';
+        applyRoleUI();
+        window.appSwitchTab('dashboard');
+        toast('आप पब्लिक व्यू में वापस आ गए हैं।', 'info');
+      };
+
+      window.appSubmitReg = function (e) {
+        e.preventDefault();
+        var editId = document.getElementById('reg-edit-id').value;
+        var checked = document.querySelector('input[name="regCategory"]:checked');
+        var entry = {
+          id: editId || ('r-' + Date.now()),
+          category: checked ? checked.value : 'स्कूली छात्र-छात्रा',
+          sport: document.getElementById('reg-sport').value,
+          name: document.getElementById('reg-name').value.trim(),
+          school: document.getElementById('reg-school').value.trim(),
+          captain: document.getElementById('reg-captain').value.trim(),
+          mobile: document.getElementById('reg-mobile').value.trim(),
+          age: document.getElementById('reg-age').value,
+          gender: document.getElementById('reg-gender').value,
+          members: document.getElementById('reg-members').value.trim(),
+          present: false
+        };
+        if (!/^\d{10}$/.test(entry.mobile)) { toast('कृपया सही 10 अंकों का मोबाइल नंबर लिखें।', 'error'); return; }
+        var dup = registrations.some(function (r) {
+          return r.id !== editId && r.sport === entry.sport && r.category === entry.category && r.name.toLowerCase() === entry.name.toLowerCase();
+        });
+        if (dup) { toast('⚠️ यह नाम इस खेल और श्रेणी में पहले से पंजीकृत है!', 'error'); return; }
+
+        if (editId) {
+          var idx = registrations.findIndex(function (r) { return r.id === editId; });
+          if (idx !== -1) { entry.present = registrations[idx].present; registrations[idx] = entry; }
+          window.appCancelRegEdit();
+          toast('✅ पंजीयन अपडेट हो गया!');
+        } else {
+          registrations.unshift(entry);
+          document.getElementById('reg-form').reset();
+          window.appPopulateRegSports();
+          toast('✅ "' + entry.name + '" का पंजीयन सफल रहा!');
+        }
+        persistAll();
+        renderDashboard();
+        renderList();
+      };
+
+      window.appCancelRegEdit = function () {
+        document.getElementById('reg-edit-id').value = '';
+        document.getElementById('reg-form-heading').textContent = 'नया पंजीयन फॉर्म';
+        document.getElementById('btn-reg-cancel-edit').classList.add('hidden');
+        document.getElementById('reg-form').reset();
+        window.appPopulateRegSports();
+        syncHeaderAndFooter();
+      };
+
+      window.appToggleAtt = function (id) {
+        var r = registrations.find(function (x) { return x.id === id; });
+        if (r) { r.present = !r.present; persistAll(); renderList(); renderDashboard(); }
+      };
+
+      window.appEditReg = function (id) {
+        var er = registrations.find(function (x) { return x.id === id; });
+        if (!er) return;
+        document.getElementById('reg-edit-id').value = er.id;
+        var radio = document.querySelector('input[name="regCategory"][value="' + er.category + '"]');
+        if (radio) radio.checked = true;
+        window.appPopulateRegSports();
+        document.getElementById('reg-sport').value = er.sport;
+        document.getElementById('reg-name').value = er.name;
+        document.getElementById('reg-school').value = er.school;
+        document.getElementById('reg-captain').value = er.captain;
+        document.getElementById('reg-mobile').value = er.mobile;
+        document.getElementById('reg-age').value = er.age;
+        document.getElementById('reg-gender').value = er.gender;
+        document.getElementById('reg-members').value = er.members || '';
+        document.getElementById('reg-form-heading').textContent = 'पंजीयन में सुधार करें';
+        document.getElementById('btn-reg-cancel-edit').classList.remove('hidden');
+        window.appSwitchTab('register');
+      };
+
+      window.appDelReg = function (id) {
+        if (!window.confirm('क्या आप इस खिलाड़ी/टीम का रिकॉर्ड हटाना चाहते हैं?')) return;
+        registrations = registrations.filter(function (x) { return x.id !== id; });
+        persistAll();
+        renderList();
+        renderDashboard();
+        toast('रिकॉर्ड हटा दिया गया।', 'info');
+      };
+
+      window.appExportCSV = function () {
+        var headers = ['श्रेणी', 'खेल', 'नाम', 'विद्यालय/वार्ड', 'कोच/कप्तान', 'मोबाइल', 'उम्र', 'वर्ग', 'सदस्य', 'उपस्थिति'];
+        var rows = registrations.map(function (r) {
+          return [r.category, r.sport, r.name, r.school, r.captain, r.mobile, r.age, r.gender, r.members || '', r.present ? 'उपस्थित' : 'प्रतीक्षित']
+            .map(function (v) { return '"' + String(v).replace(/"/g, '""') + '"'; }).join(',');
+        });
+        var blob = new Blob(['\uFEFF' + [headers.join(',')].concat(rows).join('\n')], { type: 'text/csv;charset=utf-8;' });
+        var a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = 'नर्मदा_वीरा_खेल_महोत्सव_सूची.csv';
+        a.click();
+        toast('📥 Excel (CSV) डाउनलोड हो गई!');
+      };
+
+      window.appSubmitMatch = function (e) {
+        e.preventDefault();
+        var editId = document.getElementById('match-edit-id').value;
+        var sport = document.getElementById('match-sport').value;
+        var matchObj;
+
+        if (isGroupSport(sport)) {
+          matchObj = {
+            id: editId || ('m-' + Date.now()),
+            type: 'group',
+            sport: sport,
+            round: document.getElementById('match-round').value.trim(),
+            date: document.getElementById('match-date').value,
+            time: document.getElementById('match-time').value,
+            ground: document.getElementById('match-ground').value.trim(),
+            first: document.getElementById('grp-first').value,
+            second: document.getElementById('grp-second').value,
+            third: document.getElementById('grp-third').value,
+            note: document.getElementById('match-note').value.trim()
+          };
+        } else {
+          var isManual = document.getElementById('match-manual-toggle').checked;
+          var tA = (isManual ? document.getElementById('h2h-a-text').value : document.getElementById('h2h-a-select').value).trim();
+          var tB = (isManual ? document.getElementById('h2h-b-text').value : document.getElementById('h2h-b-select').value).trim();
+          if (!tA || !tB) { toast('कृपया टीम A और B दोनों चुनें।', 'error'); return; }
+          if (tA.toLowerCase() === tB.toLowerCase()) { toast('टीम A और B एक ही नहीं हो सकते!', 'error'); return; }
+          var old = editId ? matches.find(function (x) { return x.id === editId; }) : null;
+          matchObj = {
+            id: editId || ('m-' + Date.now()),
+            type: 'h2h',
+            sport: sport,
+            round: document.getElementById('match-round').value.trim(),
+            date: document.getElementById('match-date').value,
+            time: document.getElementById('match-time').value,
+            ground: document.getElementById('match-ground').value.trim(),
+            teamA: tA, scoreA: old ? old.scoreA : 0, scoreTextA: document.getElementById('h2h-score-text-a').value.trim(),
+            teamB: tB, scoreB: old ? old.scoreB : 0, scoreTextB: document.getElementById('h2h-score-text-b').value.trim(),
+            resultType: document.getElementById('h2h-result-type').value,
+            winner: document.getElementById('h2h-winner').value,
+            note: document.getElementById('match-note').value.trim()
+          };
+        }
+
+        if (editId) {
+          var idx = matches.findIndex(function (x) { return x.id === editId; });
+          if (idx !== -1) matches[idx] = matchObj;
+          window.appCancelMatchEdit();
+          toast('✅ मैच परिणाम अपडेट हो गया!');
+        } else {
+          matches.unshift(matchObj);
+          document.getElementById('match-note').value = '';
+          document.getElementById('h2h-score-text-a').value = '';
+          document.getElementById('h2h-score-text-b').value = '';
+          toast('✅ नया मैच / राउंड बन गया!');
+        }
+        persistAll();
+        renderMatches();
+        renderWinners();
+        renderDashboard();
+      };
+
+      window.appCancelMatchEdit = function () {
+        document.getElementById('match-edit-id').value = '';
+        document.getElementById('match-form-heading').textContent = 'नया मैच / राउंड बनाएं';
+        document.getElementById('btn-match-cancel').classList.add('hidden');
+        document.getElementById('match-form').reset();
+        window.appUpdateMatchFormMode();
+      };
+
+      window.appChangeScore = function (id, side, delta) {
+        var m = matches.find(function (x) { return x.id === id; });
+        if (!m) return;
+        if (side === 'A') m.scoreA = Math.max(0, m.scoreA + delta);
+        else m.scoreB = Math.max(0, m.scoreB + delta);
+        persistAll();
+        renderMatches();
+      };
+
+      window.appEditMatch = function (id) {
+        var em = matches.find(function (x) { return x.id === id; });
+        if (!em) return;
+        document.getElementById('match-edit-id').value = em.id;
+        document.getElementById('match-sport').value = em.sport;
+        document.getElementById('match-round').value = em.round;
+        document.getElementById('match-date').value = em.date || '';
+        document.getElementById('match-time').value = em.time || '';
+        document.getElementById('match-ground').value = em.ground || '';
+        document.getElementById('match-note').value = em.note || '';
+        window.appUpdateMatchFormMode();
+        if (em.type === 'group') {
+          document.getElementById('grp-first').value = em.first || '';
+          document.getElementById('grp-second').value = em.second || '';
+          document.getElementById('grp-third').value = em.third || '';
+        } else {
+          document.getElementById('match-manual-toggle').checked = true;
+          window.appUpdateMatchFormMode();
+          document.getElementById('h2h-a-text').value = em.teamA;
+          document.getElementById('h2h-b-text').value = em.teamB;
+          document.getElementById('h2h-score-text-a').value = em.scoreTextA || '';
+          document.getElementById('h2h-score-text-b').value = em.scoreTextB || '';
+          document.getElementById('h2h-result-type').value = em.resultType || '';
+          window.appSyncWinnerDropdown();
+          document.getElementById('h2h-winner').value = em.winner || '';
+        }
+        document.getElementById('match-form-heading').textContent = 'मैच / परिणाम अपडेट करें';
+        document.getElementById('btn-match-cancel').classList.remove('hidden');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      };
+
+      window.appDelMatch = function (id) {
+        if (!window.confirm('क्या आप इस मैच को हटाना चाहते हैं?')) return;
+        matches = matches.filter(function (x) { return x.id !== id; });
+        persistAll();
+        renderMatches();
+        renderWinners();
+        renderDashboard();
+        toast('मैच हटा दिया गया।', 'info');
+      };
+
+      window.appSaveSettings = function (e) {
+        e.preventDefault();
+        settings.regOpen = document.getElementById('set-reg-open').checked;
+        settings.deadline = document.getElementById('set-deadline').value.trim() || '8 जनवरी';
+        settings.notice = document.getElementById('set-notice').value.trim() || DEFAULT_SETTINGS.notice;
+        settings.footerHelpline = document.getElementById('set-footer-helpline').value.trim();
+        settings.footerOffice = document.getElementById('set-footer-office').value.trim();
+        settings.footerEmail = document.getElementById('set-footer-email').value.trim();
+        settings.footerAddress = document.getElementById('set-footer-address').value.trim();
+        var npA = document.getElementById('set-admin-pin').value.trim();
+        var npR = document.getElementById('set-ref-pin').value.trim();
+        if (npA) settings.adminPin = npA;
+        if (npR) settings.refPin = npR;
+        document.getElementById('set-admin-pin').value = '';
+        document.getElementById('set-ref-pin').value = '';
+        persistAll();
+        syncHeaderAndFooter();
+        toast('💾 सेटिंग्स सुरक्षित हो गईं!');
+      };
+
+      window.appUploadBannerBg = function (e) {
+        var file = e.target.files[0];
+        if (!file) return;
+        var reader = new FileReader();
+        reader.onload = function () {
+          settings.bannerBg = reader.result;
+          persistAll();
+          syncHeaderAndFooter();
+          toast('🖼️ बैनर बैकग्राउंड फोटो अपडेट हो गया!');
+        };
+        reader.readAsDataURL(file);
+      };
+
+      window.appClearBannerBg = function () {
+        settings.bannerBg = '';
+        document.getElementById('set-banner-bg').value = '';
+        persistAll();
+        syncHeaderAndFooter();
+        toast('डिफ़ॉल्ट बैनर बैकग्राउंड वापस आ गया।', 'info');
+      };
+
+      window.appAddContact = function (e) {
+        e.preventDefault();
+        var phone = document.getElementById('cnt-phone').value.trim();
+        if (!/^\d{10}$/.test(phone)) { toast('कृपया सही 10 अंकों का मोबाइल नंबर लिखें।', 'error'); return; }
+        contacts.push({
+          id: 'c-' + Date.now(),
+          sport: document.getElementById('cnt-sport').value,
+          name: document.getElementById('cnt-name').value.trim(),
+          role: document.getElementById('cnt-role').value.trim() || 'खेल प्रभारी / रेफरी',
+          phone: phone
+        });
+        persistAll();
+        document.getElementById('contact-form').reset();
+        document.getElementById('cnt-role').value = 'खेल प्रभारी / रेफरी';
+        renderContacts();
+        toast('✅ नया संपर्क सूत्र जुड़ गया!');
+      };
+
+      window.appDelContact = function (id) {
+        if (!window.confirm('क्या आप इस संपर्क सूत्र को हटाना चाहते हैं?')) return;
+        contacts = contacts.filter(function (x) { return x.id !== id; });
+        persistAll();
+        renderContacts();
+        toast('संपर्क हटा दिया गया।', 'info');
+      };
+
+      window.appBackupJSON = function () {
+        var payload = JSON.stringify({ registrations: registrations, matches: matches, settings: settings, contacts: contacts }, null, 2);
+        var blob = new Blob([payload], { type: 'application/json' });
+        var a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = 'nvkm_backup.json';
+        a.click();
+        toast('📥 बैकअप फाइल डाउनलोड हो गई!');
+      };
+
+      window.appRestoreJSON = function (e) {
+        var file = e.target.files[0];
+        if (!file) return;
+        var reader = new FileReader();
+        reader.onload = function () {
+          try {
+            var data = JSON.parse(reader.result);
+            if (Array.isArray(data.registrations)) registrations = data.registrations;
+            if (Array.isArray(data.matches)) matches = data.matches;
+            if (Array.isArray(data.contacts)) contacts = data.contacts;
+            if (data.settings) settings = Object.assign({}, DEFAULT_SETTINGS, data.settings);
+            persistAll();
+            syncHeaderAndFooter();
+            renderDashboard();
+            renderList();
+            renderMatches();
+            renderWinners();
+            renderContacts();
+            toast('✅ डेटा सफलतापूर्वक रिस्टोर हो गया!');
+          } catch (err) {
+            toast('गलत JSON बैकअप फाइल!', 'error');
+          }
+        };
+        reader.readAsText(file);
+      };
+
+      window.appResetDemo = function () {
+        if (!window.confirm('क्या आप पूरा डेटा रीसेट करके डिफ़ॉल्ट डेमो डेटा वापस लाना चाहते हैं?')) return;
+        registrations = JSON.parse(JSON.stringify(DEFAULT_REGS));
+        matches = JSON.parse(JSON.stringify(DEFAULT_MATCHES));
+        settings = JSON.parse(JSON.stringify(DEFAULT_SETTINGS));
+        contacts = JSON.parse(JSON.stringify(DEFAULT_CONTACTS));
+        persistAll();
+        syncHeaderAndFooter();
+        renderDashboard();
+        renderList();
+        renderMatches();
+        renderWinners();
+        renderContacts();
+        renderSettings();
+        toast('🔄 डेमो डेटा रीसेट हो गया!', 'info');
+      };
+
+      function initApp() {
+        window.appPopulateRegSports();
+        var spOpts = '<option value="ALL">सभी खेल</option>' + ALL_SPORTS.map(function (s) { return '<option value="' + esc(s) + '">' + esc(s) + '</option>'; }).join('');
+        document.getElementById('list-sport-filter').innerHTML = spOpts;
+        document.getElementById('match-filter-sport').innerHTML = spOpts;
+        var allSp = ALL_SPORTS.map(function (s) { return '<option value="' + esc(s) + '">' + esc(s) + '</option>'; }).join('');
+        document.getElementById('match-sport').innerHTML = allSp;
+        document.getElementById('cnt-sport').innerHTML = allSp;
+
+        syncHeaderAndFooter();
+        renderDashboard();
+        renderContacts();
+        renderWinners();
+        applyRoleUI();
+      }
+
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initApp);
+      } else {
+        initApp();
+      }
+    })();
+  </script>
+</body>
+</html>
